@@ -16,7 +16,7 @@ Capturar, filtrar e analisar pacotes de rede em ambiente controlado utilizando *
 ### 1. Resolução DNS (`01-dns-resolution.png`)
 * **Comando executado:** `nslookup example.com`
 * **Filtro Wireshark:** `dns`
-* **Análise Técnica:** A captura registra a consulta (`Standard query A example.com`) enviada ao resolvedor local e a resposta (`Standard query response`) retornando os registros tipo `A` (`104.20.23.154` e `172.66.147.243`) com o respectivo tempo de cache (TTL).
+* **Análise Técnica:** A captura detalha uma resposta DNS (`Standard query response, No error`, `Transaction ID: 0x0002`) para `example.com` contendo dois registros tipo `A` (`104.20.23.154` e `172.66.147.243`) com tempo de resposta de `2.491000 ms`.
 * **Relevância Defensiva:** O monitoramento de consultas DNS permite identificar comunicação com domínios maliciosos, algoritmos de geração de domínios (DGA) e tentativas de exfiltração via *DNS tunneling*.
 
 ![Resolução DNS](evidence/01-dns-resolution.png)
