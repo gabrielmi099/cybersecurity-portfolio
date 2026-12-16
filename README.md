@@ -1,5 +1,3 @@
-# cybersecurity-portfolio
-Practical cybersecurity labs, network traffic analysis, Linux hardening, Python/Bash automation, and vulnerability/OWASP Top 10 write-ups.
 # Cybersecurity Portfolio
 
 Repositório técnico com laboratórios práticos, scripts de automação e relatórios investigativos voltados para **Cibersegurança Defensiva (Blue Team)**, **Segurança de Aplicações (AppSec / OWASP Top 10)**, **Linux** e **Análise de Vulnerabilidades**.
