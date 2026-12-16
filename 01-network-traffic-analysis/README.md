@@ -19,7 +19,7 @@ Capturar, filtrar e analisar pacotes de rede em ambiente controlado utilizando *
 * **Análise Técnica:** A captura detalha uma resposta DNS (`Standard query response, No error`, `Transaction ID: 0x0002`) para `example.com` contendo dois registros tipo `A` (`104.20.23.154` e `172.66.147.243`) com tempo de resposta de `2.491000 ms`.
 * **Relevância Defensiva:** O monitoramento de consultas DNS permite identificar comunicação com domínios maliciosos, algoritmos de geração de domínios (DGA) e tentativas de exfiltração via *DNS tunneling*.
 
-![Resolução DNS](evidence/01-dns-resolution.png)
+![Resolução DNS](evidences/01-dns-resolution.png)
 
 ---
 
@@ -32,7 +32,7 @@ Capturar, filtrar e analisar pacotes de rede em ambiente controlado utilizando *
   3. `[ACK]` (`Seq=1`, `Ack=1`) — confirmação final do cliente.
 * **Relevância Defensiva:** A inspeção das flags TCP auxilia na detecção de varreduras de portas (*SYN Scan*), anomalias de sessão e ataques de negação de serviço (*SYN Flood*).
 
-![TCP 3-Way Handshake](evidence/02-tcp-handshake.png)
+![TCP 3-Way Handshake](evidences/02-tcp-handshake.png)
 
 ---
 
@@ -45,8 +45,8 @@ Capturar, filtrar e analisar pacotes de rede em ambiente controlado utilizando *
   * **HTTPS (Porta 443 / TLSv1.3):** O tráfego inicia com a negociação criptográfica (`Server Hello`, `Change Cipher Spec`) e encapsula o protocolo HTTP dentro de registros `Application Data` cifrados, impedindo a leitura do payload por terceiros na rede.
 * **Relevância Defensiva:** Demonstra o risco de exposição de credenciais e tokens em protocolos sem criptografia (suscetíveis a *sniffing* e *Man-in-the-Middle*) e a necessidade do uso obrigatório de TLS moderno em serviços expostos.
 
-![HTTP em Texto Claro](evidence/03-http-cleartext.png)
-![HTTPS Criptografado](evidence/04-https-encrypted.png)
+![HTTP em Texto Claro](evidences/03-http-cleartext.png)
+![HTTPS Criptografado](evidences/04-https-encrypted.png)
 
 ---
 
