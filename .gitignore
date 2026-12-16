@@ -221,3 +221,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# ==========================================
+# Cybersecurity, Labs & OS
+# ==========================================
+
+# Chaves privadas, certificados e credenciais
+*.pem
+*.key
+*.crt
+*.ovpn
+*secret*
+*credentials*
+
+# Capturas brutas e imagens de VM (suba apenas evidências sanitizadas)
+*.pcap
+*.pcapng
+*.cap
+*.dump
+*.vmdk
+*.vdi
+*.ova
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.tmp
