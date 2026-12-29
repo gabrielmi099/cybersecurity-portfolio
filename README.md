@@ -6,17 +6,17 @@ Repositório técnico com laboratórios práticos, scripts de automação e rela
 
 | Projeto | Foco Técnico | Principais Ferramentas | Status |
 | :--- | :--- | :--- | :--- |
-| [01 - Network Traffic Analysis](./01-network-traffic-analysis) | Análise de pacotes, resolução DNS, TCP 3-way handshake e tráfego HTTP vs. HTTPS | Wireshark, TCP/IP, DNS, HTTP/TLS | Em andamento |
-| [02 - Linux Hardening & Automation](./02-linux-hardening-and-automation) | Auditoria básica de host Linux, análise de logs de autenticação e automação de checagens | Linux, Bash, Python, UFW, SSH | Planejado |
-| [03 - Vulnerability & Web Security Lab](./03-vulnerability-and-web-security-lab) | Reconhecimento, validação manual de vulnerabilidades e mitigação baseada no OWASP Top 10 | Nmap, Burp Suite / cURL, OWASP Juice Shop | Planejado |
+| [01 - Network Traffic Analysis](./01-network-traffic-analysis) | Análise de pacotes, resolução DNS, TCP 3-way handshake e tráfego HTTP vs. HTTPS | Wireshark, TCP/IP, DNS, HTTP/TLS | Concluído |
+| [02 - Linux Hardening & Automation](./02-linux-hardening-and-automation) | Auditoria básica de host Linux, análise de logs de autenticação e automação de checagens | Linux, Bash, Python, UFW, SSH | Concluído |
+| [03 - Vulnerability & Web Security Lab](./03-vulnerability-and-web-security-lab) | Reconhecimento, validação manual de vulnerabilidades e mitigação baseada no OWASP Top 10 | Nmap, Burp Suite / cURL, OWASP Juice Shop | Concluído |
 
-## Expansão SOC Júnior (Em Roadmap)
+## Expansão SOC Júnior (Em Roadmap intensivo)
 
 | Projeto | Foco Técnico | Status |
 | :--- | :--- | :--- |
-| `04-soc-home-lab-siem-telemetry` | Coleta de logs de endpoints (Linux/Windows Sysmon) e regras de detecção | Próxima etapa |
-| `05-soc-triage-playbooks-and-cases` | Triagem N1, análise de falsos positivos, mapeamento MITRE ATT&CK e playbooks | Próxima etapa |
-| `06-network-logs-and-incident-report` | Correlação de logs de rede/host, linha do tempo e relatório de incidente | Próxima etapa |
+| `04-soc-home-lab-siem-telemetry` | Coleta de logs de endpoints (Linux/Windows Sysmon) e regras de detecção | Planejado |
+| `05-soc-triage-playbooks-and-cases` | Triagem N1, análise de falsos positivos, mapeamento MITRE ATT&CK e playbooks | Planejado |
+| `06-network-logs-and-incident-report` | Correlação de logs de rede/host, linha do tempo e relatório de incidente | Planejado |
 
 ## Metodologia e Boas Práticas
 
